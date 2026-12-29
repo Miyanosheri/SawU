@@ -1,0 +1,5 @@
+// CI-only manual Ad Hoc signing. Values are injected by xcodebuild from GitHub Secrets.
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = Apple Distribution
+DEVELOPMENT_TEAM = $(SAWU_TEAM_ID)
+PROVISIONING_PROFILE_SPECIFIER = $(SAWU_APP_PROFILE)
