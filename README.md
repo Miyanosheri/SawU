@@ -29,5 +29,5 @@
 
 ## 作者与版权声明
 - 作者：**小时 & 林然 (Rain)**
-- 声明：本源码仅限个人学习与自部署使用，**禁止未经授权随意二改、二传、抹除作者署名或用于任何商业用途**。
+- 声明：本源码仅限个人学习与自部署使用，**私用随意，禁止未经授权随意二改、二传、抹除作者署名用于任何商业用途**。
 \n\n## iOS CI signing\n\nSee [SIGNING-GUIDE.md](SIGNING-GUIDE.md). GitHub Actions supports an unsigned IPA for Sideloadly/AltStore and a paid-team Ad Hoc-signed IPA. The workflow verifies the embedded Live Activity extension before uploading artifacts.\n
